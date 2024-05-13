@@ -12,3 +12,4 @@
 2024-05-12 19:24:56 +0000 - Optimized database schema
 2024-05-13 18:50:26 +0000 - Added support for user avatars
 2024-05-13 11:38:49 +0000 - Implemented two-factor authentication
+2024-05-13 19:26:59 +0000 - Implemented password hashing for user authentication
