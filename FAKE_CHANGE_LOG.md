@@ -10,3 +10,4 @@
 2024-05-11 15:36:09 +0000 - Added support for internationalization
 2024-05-11 10:29:25 +0000 - Optimized performance of sorting algorithm
 2024-05-12 19:24:56 +0000 - Optimized database schema
+2024-05-13 18:50:26 +0000 - Added support for user avatars
