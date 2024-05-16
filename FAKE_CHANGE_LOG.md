@@ -14,3 +14,4 @@
 2024-05-13 11:38:49 +0000 - Implemented two-factor authentication
 2024-05-13 19:26:59 +0000 - Implemented password hashing for user authentication
 2024-05-13 13:13:35 +0000 - Implemented client-side validation for forms
+2024-05-16 16:28:30 +0000 - Added support for file uploads
