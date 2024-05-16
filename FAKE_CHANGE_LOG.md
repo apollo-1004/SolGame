@@ -16,3 +16,4 @@
 2024-05-13 13:13:35 +0000 - Implemented client-side validation for forms
 2024-05-16 16:28:30 +0000 - Added support for file uploads
 2024-05-16 10:03:44 +0000 - Fixed issue with CSRF protection
+2024-05-16 11:20:06 +0000 - Updated documentation with examples
