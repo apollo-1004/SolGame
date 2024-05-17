@@ -17,3 +17,4 @@
 2024-05-16 16:28:30 +0000 - Added support for file uploads
 2024-05-16 10:03:44 +0000 - Fixed issue with CSRF protection
 2024-05-16 11:20:06 +0000 - Updated documentation with examples
+2024-05-17 18:34:24 +0000 - Fixed typos in comments
