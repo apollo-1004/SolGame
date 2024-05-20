@@ -19,3 +19,4 @@
 2024-05-16 11:20:06 +0000 - Updated documentation with examples
 2024-05-17 18:34:24 +0000 - Fixed typos in comments
 2024-05-19 08:53:41 +0000 - Updated documentation with examples
+2024-05-20 17:35:48 +0000 - Added support for error reporting
