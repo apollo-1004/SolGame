@@ -21,3 +21,4 @@
 2024-05-19 08:53:41 +0000 - Updated documentation with examples
 2024-05-20 17:35:48 +0000 - Added support for error reporting
 2024-05-24 18:49:39 +0000 - Fixed issue with file permissions
+2024-05-26 16:48:50 +0000 - Refactored JavaScript code for better modularity
