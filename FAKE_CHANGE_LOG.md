@@ -34,3 +34,4 @@
 2024-06-01 20:31:32 +0000 - Implemented backup and restore functionality
 2024-06-01 08:09:45 +0000 - Updated third-party libraries
 2024-06-03 13:38:56 +0000 - Fixed broken links in documentation
+2024-06-03 17:38:27 +0000 - Documented API endpoints
