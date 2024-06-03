@@ -36,3 +36,4 @@
 2024-06-03 13:38:56 +0000 - Fixed broken links in documentation
 2024-06-03 17:38:27 +0000 - Documented API endpoints
 2024-06-03 16:32:21 +0000 - Added unit tests for authentication module
+2024-06-03 15:54:54 +0000 - Updated error messages for clarity
