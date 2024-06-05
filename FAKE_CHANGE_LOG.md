@@ -38,3 +38,4 @@
 2024-06-03 16:32:21 +0000 - Added unit tests for authentication module
 2024-06-03 15:54:54 +0000 - Updated error messages for clarity
 2024-06-05 13:07:08 +0000 - Added support for user avatars
+2024-06-05 17:26:39 +0000 - Fixed XSS vulnerability
