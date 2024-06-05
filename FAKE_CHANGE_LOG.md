@@ -37,3 +37,4 @@
 2024-06-03 17:38:27 +0000 - Documented API endpoints
 2024-06-03 16:32:21 +0000 - Added unit tests for authentication module
 2024-06-03 15:54:54 +0000 - Updated error messages for clarity
+2024-06-05 13:07:08 +0000 - Added support for user avatars
