@@ -73,3 +73,4 @@
 2024-06-28 08:58:49 +0000 - Fixed bug in user session management
 2024-07-06 18:17:24 +0000 - Fixed issue with file permissions
 2024-07-06 20:19:03 +0000 - Refactored CSS for improved styling
+2024-07-07 10:07:53 +0000 - Refactored code to adhere to PEP 8 guidelines
